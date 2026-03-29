@@ -1,11 +1,15 @@
 :root {
     --charcoal: #10141D;
+    --muted: #667085;
+    --border: #E9EAEB;
+    --surface: #F9FAFB;
 }
 
 * {
     font-family: 'Inter', sans-serif;
     padding: 0;
     margin: 0;
+    box-sizing: border-box;
 }
 
 body {
@@ -19,7 +23,6 @@ main {
     justify-content: center;
     padding: 56px 0 0 0;
 }
-
 
 header {
     padding: 16px 4px;
@@ -63,6 +66,8 @@ header {
     top: 100%;
     left: 0;
     min-width: 150px;
+    box-shadow: 0 12px 24px rgba(16, 20, 29, 0.08);
+    z-index: 20;
 }
 
 .dropdown:hover .dropdown-menu {
@@ -76,7 +81,6 @@ header {
 .dropdown-menu a {
     padding: 10px;
     display: block;
-
 }
 
 .menu-toggle {
@@ -103,7 +107,6 @@ header {
 }
 
 @media screen and (max-width:768px) {
-
     .signup-btn {
         display: none;
     }
@@ -130,6 +133,7 @@ header {
         position: absolute;
         top: 85px;
         left: 0;
+        z-index: 30;
     }
 
     .nav-links.active {
@@ -144,17 +148,13 @@ header {
         position: static;
         display: none;
         width: 100%;
+        box-shadow: none;
     }
 
     .dropdown.active .dropdown-menu {
         display: block;
     }
-
 }
-
-
-
-
 
 button {
     padding: 12px 24px;
@@ -162,11 +162,11 @@ button {
     font-weight: 600;
     cursor: pointer;
     border-radius: 8px;
-    transition: transform 130ms ease-out;
+    transition: transform 130ms ease-out, opacity 130ms ease-out;
 }
 
 button:hover {
-    transform: scale(1.1);
+    transform: scale(1.04);
 }
 
 .charcoal {
@@ -184,6 +184,13 @@ button:hover {
     background-color: #e9e9e967;
     border: 2px solid #FFFF;
     color: #FFFF;
+}
+
+.light-btn {
+    background-color: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    color: #fff;
+    backdrop-filter: blur(6px);
 }
 
 .landing-container {
@@ -228,6 +235,12 @@ button:hover {
     line-height: 130%;
 }
 
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
 @media screen and (max-width: 1024px) {
     .landing-wrapper {
         padding-left: 40px;
@@ -241,8 +254,6 @@ button:hover {
     .landing-wrapper h2 {
         font-size: 1.1rem;
     }
-
-
 }
 
 @media screen and (max-width: 768px) {
@@ -269,6 +280,10 @@ button:hover {
     .landing-wrapper p {
         font-size: 0.9rem;
     }
+
+    .hero-buttons {
+        justify-content: center;
+    }
 }
 
 @media screen and (max-width: 480px) {
@@ -294,8 +309,6 @@ button:hover {
         line-height: 1.4;
     }
 }
-
-
 
 .list-container {
     display: flex;
@@ -334,7 +347,13 @@ button:hover {
     .card-container {
         width: 350px;
     }
+}
 
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    height: 100%;
 }
 
 .card-wrapper {
@@ -342,11 +361,12 @@ button:hover {
     padding: 8px;
     cursor: pointer;
     transition: 120ms;
+    border-radius: 16px;
 }
 
 .card-wrapper:hover {
-    scale: 102%;
-    border-radius: 16px;
+    transform: translateY(-4px);
+    background-color: #fafafa;
     transition: 120ms;
 }
 
@@ -354,11 +374,14 @@ button:hover {
     font-size: 14px;
     line-height: 130%;
     letter-spacing: 0.5px;
+    color: var(--muted);
 }
 
 .card-wrapper h2 {
     line-height: 150%;
     letter-spacing: 0.3px;
+    color: var(--charcoal);
+    margin: 12px 0 10px 0;
 }
 
 .card-wrapper img {
@@ -371,6 +394,8 @@ button:hover {
     flex-direction: row;
     align-items: center;
     gap: 8px;
+    margin-top: 16px;
+    color: var(--charcoal);
 }
 
 .profile-picture {
@@ -412,10 +437,12 @@ footer {
     line-height: 150%;
     letter-spacing: 1px;
     font-size: 2.1rem;
+    text-align: center;
 }
 
 .footer-wrapper p {
     line-height: 200%;
+    text-align: center;
 }
 
 .buttons-wrapper {
@@ -423,6 +450,8 @@ footer {
     flex-direction: row;
     gap: 16px;
     padding: 32px 0;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 .copiright-wrapper {
@@ -430,6 +459,7 @@ footer {
     flex-direction: row;
     justify-content: space-between;
     width: 100%;
+    gap: 16px;
 }
 
 .copiright-wrapper p {
@@ -454,4 +484,18 @@ footer ul a {
     justify-content: space-between;
     width: 90%;
     margin: 72px 32px;
+    gap: 24px;
+}
+
+@media screen and (max-width: 900px) {
+    .contacts-wrapper {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .copiright-wrapper {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
 }

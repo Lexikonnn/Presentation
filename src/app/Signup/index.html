@@ -2,9 +2,9 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Signup</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
     <link rel="stylesheet" href="./styles.css" />
 </head>
 
@@ -24,27 +24,29 @@
             <ul class="nav-links">
                 <li><a href="../../../index.html">Home</a></li>
                 <li class="dropdown">
-                    <a href="#">Products <img src="../../../public/assets/arrow.svg"></a>
+                    <a href="../Products/index.html">Products <img src="../../../public/assets/arrow.svg"
+                            alt="arrow"></a>
                     <ul class="dropdown-menu">
-                        <li><a href="#">Featured</a></li>
-                        <li><a href="#">Top sales</a></li>
-                        <li><a href="#">Limited collection</a></li>
+                        <li><a href="../Products/index.html">Top rated</a></li>
+                        <li><a href="../Products/index.html">Season offer</a></li>
+                        <li><a href="../Products/index.html">Limited edition</a></li>
                     </ul>
                 </li>
                 <li class="dropdown">
-                    <a href="#">Blog <img src="../../../public/assets/arrow.svg"></a>
+                    <a href="../Blog/index.html">Blog <img src="../../../public/assets/arrow.svg" alt="arrow"></a>
                     <ul class="dropdown-menu">
-                        <li><a href="#">News</a></li>
-                        <li><a href="#">Top rated</a></li>
-                        <li><a href="#">Subscription</a></li>
+                        <li><a href="../Blog/index.html">Newest</a></li>
+                        <li><a href="../Blog/index.html">Favourite</a></li>
                     </ul>
                 </li>
-                <li><a href="#">Pricing</a></li>
+                <li><a href="../Pricing/index.html">Pricing</a></li>
                 <li><a href="../Aboutus/index.html">About Us</a></li>
-                <li class="signup-mobile"><a href="./index.html">Sign Up</a></li>
+                <li><a href="../Contact/index.html">Contact</a></li>
+                <li class="signup-mobile"><a href="../Signup/index.html">Sign Up</a></li>
             </ul>
+
             <div class="signup-btn">
-                <a href="./index.html">
+                <a href="../Signup/index.html">
                     <button class="charcoal">Sign Up</button>
                 </a>
             </div>
@@ -52,37 +54,113 @@
     </header>
 
     <main>
-        <div class="card-container">
-            <div class="card-wrapper">
-                <div class="title-wrapper">
-                    <h1>Sign in</h1>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br /> Pellentesque quis pretium purus.</p>
-                </div>
-                <div class="credentials-wrapper">
-                    <input type="email" id="email" name="email" placeholder="Email...">
-                    <input type="password" id="password" name="password" placeholder="Password...">
-                    <a href="../ForgotPasswd/index.html">Forgot password?</a>
-                    <button class="charcoal">Get Started</button>
-                </div>
-                <div class="line-wrapper">
-                    <hr />
-                    <p>Or sign in with</p>
-                    <hr />
-                </div>
-                <div class="nocredentials-wrapper">
-                    <div>
-                        <img src="../../../public/assets/google.svg" alt="" />
+        <section class="signup-hero">
+            <div class="signup-copy">
+                <span class="eyebrow">Create account</span>
+                <h1>Start building with Untitled UI today</h1>
+                <p>
+                    Mock signup page with polished UI, clear hierarchy and simple onboarding flow.
+                </p>
+            </div>
+
+            <div class="card-container">
+                <div class="card-wrapper">
+                    <div class="title-wrapper">
+                        <h2>Create your account</h2>
+                        <p>Join your team and start exploring the platform in a few clicks.</p>
                     </div>
-                    <div>
-                        <img src="../../../public/assets/facebook.svg" alt="" />
+
+                    <form class="credentials-wrapper">
+                        <div class="row-wrapper">
+                            <input type="text" name="firstName" placeholder="First name" required />
+                            <input type="text" name="lastName" placeholder="Last name" required />
+                        </div>
+
+                        <input type="email" id="email" name="email" placeholder="Email address" required />
+                        <input type="password" id="password" name="password" placeholder="Password" required />
+                        <input type="password" id="password-confirm" name="confirmPassword"
+                            placeholder="Confirm password" required />
+
+                        <label class="checkbox-wrapper">
+                            <input type="checkbox" required />
+                            <span>I agree with the terms and privacy policy</span>
+                        </label>
+
+                        <a class="forgot-link" href="../ForgotPassword/index.html">Forgot password?</a>
+
+                        <button type="submit" class="charcoal full-width">Create account</button>
+                    </form>
+
+                    <div class="line-wrapper">
+                        <hr />
+                        <p>Or continue with</p>
+                        <hr />
                     </div>
-                    <div>
-                        <img src="../../../public/assets/apple.svg" alt="" />
+
+                    <div class="nocredentials-wrapper">
+                        <div>
+                            <img src="../../../public/assets/google.svg" alt="Google" />
+                            <p>Google</p>
+                        </div>
+                        <div>
+                            <img src="../../../public/assets/apple.svg" alt="Apple" />
+                            <p>Apple</p>
+                        </div>
                     </div>
+
+                    <p class="signin-text">
+                        Already have an account?
+                        <a href="../ForgotPassword/index.html">Sign in</a>
+                    </p>
                 </div>
             </div>
-        </div>
+        </section>
     </main>
+
+    <footer>
+        <div class="footer-wrapper">
+            <h2>Let's get started on something great</h2>
+            <p>Join over 4000+ startups already growing with untitled</p>
+            <div class="buttons-wrapper">
+                <a href="../Contact/index.html"><button class="transparent">Contact us</button></a>
+                <a href="./index.html"><button class="grey">Get Started</button></a>
+            </div>
+            <div class="contacts-wrapper">
+                <ul>
+                    <li><a href="../Products/index.html">Product</a></li>
+                    <li><a href="../Products/index.html">Overview</a></li>
+                    <li><a href="../Products/index.html">Features</a></li>
+                    <li><a href="../Products/index.html">Solutions</a></li>
+                    <li><a href="../Products/index.html">Tutorials</a></li>
+                </ul>
+                <ul>
+                    <li><a href="../Aboutus/index.html">Company</a></li>
+                    <li><a href="../Aboutus/index.html">About Us</a></li>
+                    <li><a href="../Aboutus/index.html">Careers</a></li>
+                    <li><a href="../Aboutus/index.html">Press</a></li>
+                    <li><a href="../Aboutus/index.html">News</a></li>
+                </ul>
+                <ul>
+                    <li><a href="../Blog/index.html">Resources</a></li>
+                    <li><a href="../Blog/index.html">Blog</a></li>
+                    <li><a href="../Blog/index.html">Newsletter</a></li>
+                    <li><a href="../Blog/index.html">Events</a></li>
+                    <li><a href="../Blog/index.html">Help centre</a></li>
+                </ul>
+                <ul>
+                    <li><a href="../Contact/index.html">Contact</a></li>
+                    <li><a href="../Contact/index.html">Support</a></li>
+                    <li><a href="../Contact/index.html">Sales</a></li>
+                    <li><a href="../Pricing/index.html">Pricing</a></li>
+                    <li><a href="./index.html">Get Started</a></li>
+                </ul>
+            </div>
+            <div class="copiright-wrapper">
+                <h1>Untitled UI</h1>
+                <p>©2025 Untitled UI. All rights reserved</p>
+            </div>
+        </div>
+    </footer>
 
     <script src="../../util/dropdown.js"></script>
 </body>
