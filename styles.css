@@ -194,10 +194,11 @@ button:hover {
 }
 
 .landing-container {
-    height: 90vh;
+    position: relative;
+    height: 82vh;
     display: flex;
-    justify-content: start;
-    align-items: end;
+    justify-content: flex-start;
+    align-items: flex-end;
     background-image: url('./public/assets/landing.jpg');
     background-size: cover;
     background-position: center;
@@ -205,80 +206,122 @@ button:hover {
     border-radius: 16px;
     margin-top: 8px;
     padding: 0 5%;
+    overflow: hidden;
+}
+
+.landing-container::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg,
+            rgba(16, 20, 29, 0.28) 0%,
+            rgba(16, 20, 29, 0.48) 45%,
+            rgba(16, 20, 29, 0.72) 100%);
+    z-index: 1;
 }
 
 .landing-wrapper {
+    position: relative;
+    z-index: 2;
     color: #FFFF;
     display: flex;
     flex-direction: column;
-    gap: 24px;
-    padding-bottom: 120px;
+    gap: 18px;
+    padding-bottom: 96px;
     padding-left: 60px;
-    max-width: 80%;
+    max-width: 620px;
 }
 
 .landing-wrapper h2 {
-    color: #eeeeee;
-    font-size: 1.2rem;
+    color: #f2f2f2;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
 }
 
 .landing-wrapper p {
-    font-weight: 500;
-    letter-spacing: 1px;
-    line-height: 120%;
+    font-weight: 400;
+    font-size: 1rem;
+    letter-spacing: 0.2px;
+    line-height: 160%;
+    color: #f3f4f6;
+    max-width: 560px;
 }
 
 .landing-wrapper h1 {
-    font-size: 3rem;
+    font-size: 3.2rem;
     font-weight: 600;
-    letter-spacing: 1px;
-    line-height: 130%;
+    letter-spacing: 0.3px;
+    line-height: 120%;
+    max-width: 620px;
 }
 
 .hero-buttons {
     display: flex;
     gap: 16px;
     flex-wrap: wrap;
+    margin-top: 8px;
 }
 
 @media screen and (max-width: 1024px) {
+    .landing-container {
+        height: 72vh;
+    }
+
     .landing-wrapper {
-        padding-left: 40px;
-        max-width: 90%;
+        padding-left: 32px;
+        padding-bottom: 72px;
+        max-width: 540px;
     }
 
     .landing-wrapper h1 {
-        font-size: 2.5rem;
+        font-size: 2.6rem;
     }
 
-    .landing-wrapper h2 {
-        font-size: 1.1rem;
+    .landing-wrapper p {
+        font-size: 0.95rem;
     }
 }
 
 @media screen and (max-width: 768px) {
     .landing-container {
-        height: 60vh;
+        height: 62vh;
         align-items: center;
+        justify-content: center;
         text-align: center;
+        padding: 0 20px;
+    }
+
+    .landing-container::before {
+        background: linear-gradient(180deg,
+                rgba(16, 20, 29, 0.4) 0%,
+                rgba(16, 20, 29, 0.58) 45%,
+                rgba(16, 20, 29, 0.8) 100%);
     }
 
     .landing-wrapper {
-        padding: 20px;
+        padding: 0;
+        padding-bottom: 0;
         max-width: 100%;
+        align-items: center;
+        gap: 16px;
     }
 
     .landing-wrapper h1 {
         font-size: 2rem;
-        line-height: 120%;
+        line-height: 118%;
+        max-width: 100%;
     }
 
     .landing-wrapper h2 {
-        font-size: 1rem;
+        font-size: 0.95rem;
     }
 
     .landing-wrapper p {
-        font-size: 0.9rem;
+        font-size: 0.92rem;
+        line-height: 150%;
+        max-width: 420px;
     }
 
     .hero-buttons {
@@ -288,25 +331,30 @@ button:hover {
 
 @media screen and (max-width: 480px) {
     .landing-container {
-        height: 50vh;
-        padding: 0 5%;
-    }
-
-    .landing-wrapper {
-        padding: 10px;
+        height: 56vh;
+        padding: 0 16px;
     }
 
     .landing-wrapper h1 {
-        font-size: 1.8rem;
+        font-size: 1.65rem;
     }
 
     .landing-wrapper h2 {
-        font-size: 0.9rem;
+        font-size: 0.85rem;
     }
 
     .landing-wrapper p {
-        font-size: 0.8rem;
-        line-height: 1.4;
+        font-size: 0.85rem;
+        line-height: 145%;
+        max-width: 300px;
+    }
+
+    .hero-buttons {
+        gap: 12px;
+    }
+
+    .hero-buttons button {
+        width: 100%;
     }
 }
 
